@@ -9,8 +9,7 @@ const projets = [
         description: "Un site web pour la vente de voiture en concession, réalisé avec WordPress",
         image: "/Projets/SyMotors/01.webp",
         tags: ["WordPress"],
-        demoUrl: "https://github.com/OLAYODE-Ilerioluwa/Ilerioluwa-Olayode_Portfolio/tree/main/Site_SY-Motors",
-        githubUrl: "https://github.com/OLAYODE-Ilerioluwa/Ilerioluwa-Olayode_Portfolio/tree/main/Site_SY-Motors",
+        githubUrl: "#",
     },
     {
         id: 2,
@@ -19,7 +18,7 @@ const projets = [
         image: "/Projets/MexiGo/01-accueil.webp",
         tags: ["HTML", "CSS", "JavaScript"],
         demoUrl: "#",
-        githubUrl: "https://github.com/OLAYODE-Ilerioluwa/Ilerioluwa-Olayode_Portfolio/tree/main/Site_Mexigo",
+        githubUrl: "https://github.com/OLAYODE-Ilerioluwa/Site_Mexigo",
     },
     {
         id: 3,
@@ -28,7 +27,7 @@ const projets = [
         image: "/Projets/Yuki/01-accueil.webp",
         tags: ["HTML", "CSS", "Firebase", "Figma"],
         demoUrl: "#",
-        githubUrl: "https://github.com/OLAYODE-Ilerioluwa/Ilerioluwa-Olayode_Portfolio/tree/main/Site_Yuki",
+        githubUrl: "#",
     },
     {
         id: 4,
@@ -37,7 +36,7 @@ const projets = [
         image: "/Projets/Capture d'écran 2026-09-21 082324.png",
         tags: ["Python"],
         demoUrl: "#",
-        githubUrl: "https://github.com/OLAYODE-Ilerioluwa/Ilerioluwa-Olayode_Portfolio/tree/main/JEU_LA_DUELLETE",
+        githubUrl: "https://github.com/OLAYODE-Ilerioluwa/Jeu-de-la-Duellete",
     },
     {
         id: 5,
@@ -46,7 +45,7 @@ const projets = [
         image: "/Projets/Capture d'écran 2026-09-21 082410.png",
         tags: ["Python"],
         demoUrl: "#",
-        githubUrl: "https://github.com/OLAYODE-Ilerioluwa/Ilerioluwa-Olayode_Portfolio/tree/main/JEU-HEROS",
+        githubUrl: "https://github.com/OLAYODE-Ilerioluwa/Jeu-Heros",
     },
     {
         id: 6,
@@ -55,7 +54,7 @@ const projets = [
         image: "/Projets/Capture d'écran 2026-09-21 100037.png",
         tags: ["Python", "BeautifulSoup", "Scrapy", "CSV"],
         demoUrl: "#",
-        githubUrl: "https://github.com/OLAYODE-Ilerioluwa/Ilerioluwa-Olayode_Portfolio/tree/main/EXERCICE-SOW",
+        githubUrl: "https://github.com/OLAYODE-Ilerioluwa/EXERCICE-SOW",
     },
     {
         id: 7,
@@ -64,7 +63,7 @@ const projets = [
         image: "/Projets/slimev1.png",
         tags: ["Java/JavaFx"],
         demoUrl: "#",
-        githubUrl: "https://github.com/OLAYODE-Ilerioluwa/2027SIO_IlerioluwaOLAYODE",
+        githubUrl: "https://github.com/OLAYODE-Ilerioluwa/Ascension-Jeu-RPG",
     },
     {
         id: 8,
@@ -84,7 +83,7 @@ const projets = [
         tags: ["TypeScript", "Java"],
         status: "En cours",
         demoUrl: "#",
-        githubUrl: "#",
+        githubUrl: "https://github.com/OLAYODE-Ilerioluwa/Corco---ApplicationEtudiant",
     },
 ];
 
@@ -175,7 +174,7 @@ export const Projets = () => {
                         className="cosmic-button w-fit flex items-center mx-auto gap-2"
                         target="_blank"
                         rel="noopener noreferrer"
-                        href="https://github.com/OLAYODE-Ilerioluwa/Ilerioluwa-Olayode_Portfolio"
+                        href="https://github.com/OLAYODE-Ilerioluwa?tab=repositories"
                     >
                         Visiter mon Github <ArrowRight size={16} />
                     </a>
