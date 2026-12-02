@@ -1,5 +1,5 @@
 import { Mail,Phone,MapPin } from "lucide-react";
-import { BsInstagram, BsLinkedin, BsTwitter } from "react-icons/bs";
+import { BsLinkedin, BsGithub } from "react-icons/bs";
 import { cn } from "../lib/utils";
 import { Send } from "lucide-react";
 import { useToast } from "../hooks/use-toast";
@@ -102,16 +102,12 @@ export const Contact = () =>{
                     <div className="pt-8">
                         <h4 className="font-medium mb-4">Suivez-<span className="text-primary">moi</span> </h4>
                         <div className="flex space-x-4 justify-center">
-                            <a href="https://www.linkedin.com/in/ileri-olayode" target="_blank">
-                                <BsLinkedin/>
+                            <a href="https://www.linkedin.com/in/ileri-olayode" target="_blank" rel="noreferrer" aria-label="LinkedIn" className="hover:text-primary transition-colors">
+                                <BsLinkedin size={24}/>
                             </a>
-                            <a href="https://x.com/nvxlfr" target="_blank" rel="noreferrer">
-                                <BsTwitter/>
+                            <a href="https://github.com/OLAYODE-Ilerioluwa" target="_blank" rel="noreferrer" aria-label="GitHub" className="hover:text-primary transition-colors">
+                                <BsGithub size={24}/>
                             </a>
-                            <a href="" target="">
-                                <BsInstagram/>
-                            </a>
-                            
                         </div>
 
                     </div>

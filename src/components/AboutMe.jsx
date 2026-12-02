@@ -17,14 +17,19 @@ export const AboutMe = () => {
                             <h3 className="text-2xl font-semibold"> Un jeune développeur passionné par la programmation </h3>
 
                             <p className="text-muted-foreground">
-                                Grâce à mes deux années en BTS SIO, j'ai pu prendre conscience de ce que je voulais réaliser. 
-                                J'ai pu me spécialiser dans la création de sites et d'applications, ce qui m'a permis d'apprendre différents langages comme HTML/CSS, JavaScript, Java, React ou encore PHP. 
-                                Je réalise des sites responsifs, accessibles et des applications web performantes en utilisant des technologies modernes. 
-                                J'ai créé mon auto-entreprise après ma première année pour mettre en pratique ce que j'ai appris, me lancer un défi, mais aussi pour gagner en expérience.
+                                Étudiant en BTS SIO, option SLAM (Solutions Logicielles et Applications), je me forme au développement d'applications, de sites web et de bases de données, ainsi qu'à la collecte de données.
+                                Cette spécialisation m'a permis d'apprendre différents langages comme Java, HTML/CSS, JavaScript, Python, PHP ou encore React.
+                                Je réalise des sites responsifs, accessibles et des applications web performantes en utilisant des technologies modernes.
                             </p>
 
                             <p className="text-muted-foreground">
-                                Si vous avez des opportunités de stage, des idées de projets ou même un site que vous souhaitez réaliser, je suis à votre disposition.
+                                J'ai créé mon auto-entreprise de développement web (Studio NVXL) après ma première année, pour mettre en pratique ce que j'apprends, me lancer un défi et gagner en expérience : conception de sites vitrines, fonctionnalités de réservation, gestion de contenu et relation directe avec les clients.
+                                Ces missions m'ont appris à travailler en autonomie comme en équipe, à communiquer avec des interlocuteurs non techniques et à m'adapter rapidement à de nouvelles technologies.
+                            </p>
+
+                            <p className="text-muted-foreground">
+                                Je recherche actuellement une alternance pour septembre 2027, en Île-de-France, dans le développement d'applications ou de sites web.
+                                Si vous avez une opportunité, une idée de projet ou un site que vous souhaitez réaliser, je suis à votre disposition.
                             </p>
 
                             <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
@@ -63,10 +68,10 @@ export const AboutMe = () => {
                                         <User className="h-6 w-6 text-primary"/>
                                     </div>
                                     <div className="text-left">
-                                        <h4 className="font-semibold text-lg"> Formation BTS SIO </h4>
+                                        <h4 className="font-semibold text-lg"> Formation BTS SIO option SLAM </h4>
 
                                         <p className="text-muted-foreground">
-                                            Bases solides en algorithmique, gestion de bases de données et architecture d'applications web.
+                                            Option Solutions Logicielles et Applications : conception, développement et maintenance d'applications, avec des bases solides en algorithmique, bases de données et architecture web.
                                         </p>
 
                                     </div>

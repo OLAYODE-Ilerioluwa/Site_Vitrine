@@ -16,6 +16,8 @@ import { VscCode } from "react-icons/vsc";
 import { SiIntellijidea } from "react-icons/si";
 import { SiSpringboot } from "react-icons/si";
 import { FaSymfony } from "react-icons/fa";
+import { SiTypescript } from "react-icons/si";
+import { FaWordpress } from "react-icons/fa";
 
 const skills = [
 
@@ -24,7 +26,9 @@ const skills = [
     {name: "JavaScript",  category: "frontend",logo:IoLogoJavascript, level_text: "Débutant Avancé"},
     {name: "React",  category: "frontend",logo:FaReact, level_text: "Débutant Avancé"},
     {name: "Next.js",  category: "frontend",logo:SiNextdotjs, level_text: "Débutant Avancé"},
-    {name: "Tailwind CSS",  category: "frontend",logo:RiTailwindCssFill, level_text: "Débutant Anvancé"},
+    {name: "Tailwind CSS",  category: "frontend",logo:RiTailwindCssFill, level_text: "Débutant Avancé"},
+    {name: "TypeScript",  category: "frontend",logo:SiTypescript, level_text: "En apprentissage"},
+    {name: "WordPress",  category: "frontend",logo:FaWordpress, level_text: "Efficace"},
     
 
     // Backend
@@ -40,7 +44,7 @@ const skills = [
     {name: "Docker", level: 70, category: "tools",logo:FaDocker, level_text: "Compétent"},
     {name: "Figma", level: 70, category: "tools",logo:FaFigma, level_text: "Débutant Avancé"},
     {name: "VS Code", level: 85, category: "tools",logo:VscCode, level_text: "Efficace"},
-    {name: "IntelliJ", level: 80, category: "tools",logo:SiIntellijidea, level_text: "Comptétent"},
+    {name: "IntelliJ", level: 80, category: "tools",logo:SiIntellijidea, level_text: "Compétent"},
 
 ]
 
@@ -57,7 +61,7 @@ export const Skills = () => {
             className="py-24 px-4 relative bg-secondary/30"
         >
             <div className="container mx-auto max-w-5xl">
-                <h2 className="text-3x md:text-4xl font-bold mb-12 text-center">
+                <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">
                     Mes <span className="text-primary"> Skills </span>
                 </h2>
 
@@ -67,7 +71,7 @@ export const Skills = () => {
                             key={key} 
                             onClick={() => setActiveCategory(category)}
                             className={cn("px-5 py-2 rounded-full transition-colors duration-300 capitalize",
-                                    activeCategory == category ? "bg-primary text-primary-foreground" : "bg-secondary/70 text-foreground hover:bd-secondary"
+                                    activeCategory == category ? "bg-primary text-primary-foreground" : "bg-secondary/70 text-foreground hover:bg-secondary"
                             )}
                         >
                             {category}

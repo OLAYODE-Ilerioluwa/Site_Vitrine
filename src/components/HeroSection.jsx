@@ -11,10 +11,22 @@ export const HeroSection = () => {
                     <span className="text-primary ml-2 opacity-0 animate-fade-in-delay-2">{" "}Ilerioluwa Olayode</span>
                 </h1>
 
-                <p className="text-lg md:text-xl text-muted-foreground max-2-2xl mx-auto opacity-0 animate-fade-in-delay-3">
-                    Je suis étudiant en BTS SIO 2e année et je suis passionné par l'informatique. 
-                    En recherche de stage pour clôturer mon année, je suis aussi en quête de nouveaux défis, comme la création d'un jeu ou la réalisation de sites pour des clients.
+                <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto opacity-0 animate-fade-in-delay-3">
+                    Étudiant en 2<sup>e</sup> année de BTS SIO option SLAM (développement d'applications et web), je réalise des sites web pour des clients via mon auto-entreprise.
+                    Je recherche une alternance pour septembre 2027 en Île-de-France, pour continuer à monter en compétences sur des projets réels.
                 </p>
+
+                <div className="flex flex-wrap justify-center gap-3 opacity-0 animate-fade-in-delay-3">
+                    <span className="rounded-full bg-accent px-4 py-1.5 text-sm font-medium text-accent-foreground">
+                        Recherche alternance
+                    </span>
+                    <span className="rounded-full bg-accent px-4 py-1.5 text-sm font-medium text-accent-foreground">
+                        Septembre 2027
+                    </span>
+                    <span className="rounded-full bg-accent px-4 py-1.5 text-sm font-medium text-accent-foreground">
+                        Île-de-France
+                    </span>
+                </div>
 
                 <div className="opacity-0 animate-fade-in-delay-4">
                     <a href="#projets" className="cosmic-button">

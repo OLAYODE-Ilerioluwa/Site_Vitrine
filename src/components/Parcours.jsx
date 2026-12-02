@@ -10,18 +10,18 @@ const parcours = [
         title: "Lycée Le Rebours - BTS SIO option SLAM",
         lieu: "Paris",
         period: "2025 - 2027",
-        description : "Un BTS qui m'a permis de consolider de bonnes bases, tant techniques que théoriques, et où j'ai pu me fixer des objectifs pour me dépasser."
+        description : "BTS Services informatiques aux Organisations, option Solutions Logicielles et Applications (SLAM) : conception, développement et maintenance d'applications. Un cursus qui consolide mes bases techniques et théoriques, et où je me fixe des objectifs pour me dépasser."
     },
     {
         id:2,
         title: "UVSQ en Yvelines",
         lieu: "Versailles",
-        period: "2021 - 2024",
+        period: "2021 - 2023",
         description : "Après une année en double licence Bio/Info et deux années de licence simple Info, j'ai décidé de prendre une année de réflexion pour savoir ce que je voulais faire."
     },
     {
         id:1,
-        title: "Lycée Jean Racine - BAC Géneral",
+        title: "Lycée Jean Racine - Bac Général",
         lieu: "Montdidier",
         period: "2019 - 2021",
         description : "3 ans au lycée Jean Racine, Bac obtenu avec les spécialités : NSI, SVT et l'option : Maths."

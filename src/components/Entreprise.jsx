@@ -5,37 +5,39 @@ const entreprises = [
         id: 1,
         name: "Oratis IA",
         type: "Stage",
+        period: "Mai - juin 2026",
         role: "Développeur Python",
         lieu: "Paris - à distance",
-        description: "Stage consacré à la collecte et à la structuration de données d'agents immobiliers au Mexique, avec des scrapers développés en Python.",
+        description: "Stage consacré à la collecte et à la structuration de données d'agents immobiliers au Mexique, avec des scrapers développés en Python. Sécurisation du code : requêtes plus courtes, plus rapides et moins fragiles, notamment pour les pages protégées.",
         stats: [
             { value: "11", label: "scrapers" },
-            { value: "≈ 3 600", label: "profils collectés" },
+            { value: "600+", label: "agents collectés" },
         ],
-        tags: ["Python", "BeautifulSoup", "Scrapy", "CSV"],
+        tags: ["Python", "BeautifulSoup", "Scrapy", "Selenium", "API JSON", "CSV"],
         url: null,
     },
     {
         id: 2,
         name: "Studio NVXL",
-        type: "Freelance",
+        type: "Auto-entreprise",
+        period: "Depuis 2026",
         role: "Développeur web",
         lieu: "Île-de-France",
-        description: "Mon activité de création de sites web sur mesure pour les professionnels, du site vitrine aux fonctionnalités de réservation et de gestion de contenu.",
+        description: "Mon auto-entreprise de développement web : création de sites sur mesure pour des professionnels, du site vitrine aux fonctionnalités de réservation et de gestion de contenu, avec la relation client de bout en bout.",
         stats: [],
-        tags: ["HTML", "CSS", "JavaScript", "Firebase","React", "Tailwind","Vercel"],
+        tags: ["HTML", "CSS", "JavaScript", "Firebase", "React", "Tailwind", "Vercel"],
         url: null,
     },
     {
         id: 3,
-        name: "ACDI TOGO/FRANCE",
+        name: "ACDI France",
         type: "Stage",
-        status: "À venir",
-        role: "Stagiaire développeur",
+        period: "Janvier - février 2027",
+        role: "Stagiaire développeur web",
         lieu: "Paris - à distance",
-        description: "Prochain stage de ma formation, qui me permettra de poursuivre ma montée en compétences en développement.",
+        description: "Stage déjà acquis au sein de cette association humanitaire (France et Togo) : refonte et maintenance de leur site Internet, création de formulaires de contact, organisation des données et optimisation du référencement (SEO).",
         stats: [],
-        tags: [],
+        tags: ["Développement web", "SEO", "Formulaires"],
         url: null,
     },
 ];
@@ -71,10 +73,8 @@ export const Entreprise = () => {
                                     </div>
                                 </div>
                                 <span className="flex shrink-0 items-center gap-2 rounded-full bg-accent px-3 py-1 text-xs font-medium text-accent-foreground">
-                                    {entreprise.status && (
-                                        <span className="h-2 w-2 animate-pulse-subtle rounded-full bg-primary" />
-                                    )}
-                                    {entreprise.status ? `${entreprise.type} · ${entreprise.status}` : entreprise.type}
+                                    <span className="h-2 w-2 rounded-full bg-primary" />
+                                    {entreprise.type} · {entreprise.period}
                                 </span>
                             </div>
 

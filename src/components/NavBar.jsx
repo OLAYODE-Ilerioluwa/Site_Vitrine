@@ -10,6 +10,7 @@ const navItems = [
   { name: "Accueil", href: "#accueil" },
   { name: "Présentation", href: "#about" },
   { name: "Parcours", href:"#parcours"},
+  { name: "Expérience", href: "#entreprises" },
   { name: "Skills", href: "#skills" },
   { name: "Projets", href: "#projets" },
   { name: "Contact", href: "#contact" },
