@@ -18,6 +18,10 @@ import { SiSpringboot } from "react-icons/si";
 import { FaSymfony } from "react-icons/fa";
 import { SiTypescript } from "react-icons/si";
 import { FaWordpress } from "react-icons/fa";
+import { SiShopify } from "react-icons/si";
+import { SiWebflow } from "react-icons/si";
+import { SiScrapy } from "react-icons/si";
+import { SiSelenium } from "react-icons/si";
 
 const skills = [
 
@@ -29,12 +33,16 @@ const skills = [
     {name: "Tailwind CSS",  category: "frontend",logo:RiTailwindCssFill, level_text: "Débutant Avancé"},
     {name: "TypeScript",  category: "frontend",logo:SiTypescript, level_text: "En apprentissage"},
     {name: "WordPress",  category: "frontend",logo:FaWordpress, level_text: "Efficace"},
+    {name: "Shopify",  category: "frontend",logo:SiShopify, level_text: "En apprentissage"},
+    {name: "Webflow",  category: "frontend",logo:SiWebflow, level_text: "En apprentissage"},
     
 
     // Backend
     {name: "Java", level: 85, category: "backend",logo:FaJava, level_text: "Compétent"},
     {name: "PHP", level: 70, category: "backend",logo:FaPhp, level_text: "Débutant Avancé"},
     {name: "Python", level: 95, category: "backend",logo:FaPython, level_text: "Efficace"},
+    {name: "Scrapy",  category: "backend",logo:SiScrapy, level_text: "Efficace"},
+    {name: "Selenium",  category: "backend",logo:SiSelenium, level_text: "Efficace"},
     {name: "SQL", level: 75, category: "backend",logo:TbSql, level_text: "Compétent"},
     {name: "SpringBoot", level: 70, category: "backend",logo:SiSpringboot, level_text: "Débutant Avancé"},
     {name: "Symfony",category: "backend" ,level_text:"Débutant",logo:FaSymfony },

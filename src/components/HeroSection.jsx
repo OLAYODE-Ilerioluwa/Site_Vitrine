@@ -12,7 +12,7 @@ export const HeroSection = () => {
                 </h1>
 
                 <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto opacity-0 animate-fade-in-delay-3">
-                    Étudiant en 2<sup>e</sup> année de BTS SIO option SLAM (développement d'applications et web), je réalise des sites web pour des clients via mon auto-entreprise.
+                    Étudiant en 2<sup>e</sup> année de BTS SIO option SLAM (développement d'applications et web), j'aide les petites entreprises à gagner du temps : j'automatise leurs tâches répétitives (bots, scraping de données) et je mets en place leurs boutiques et sites avec des outils no-code comme WordPress, Shopify ou Webflow.
                     Je recherche une alternance pour septembre 2027 en Île-de-France, pour continuer à monter en compétences sur des projets réels.
                 </p>
 

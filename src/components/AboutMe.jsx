@@ -1,4 +1,4 @@
-import {Code, User , Briefcase} from "lucide-react";
+import {Bot, User , Briefcase} from "lucide-react";
 
 
 export const AboutMe = () => {
@@ -23,13 +23,13 @@ export const AboutMe = () => {
                             </p>
 
                             <p className="text-muted-foreground">
-                                J'ai créé mon auto-entreprise de développement web (Studio NVXL) après ma première année, pour mettre en pratique ce que j'apprends, me lancer un défi et gagner en expérience : conception de sites vitrines, fonctionnalités de réservation, gestion de contenu et relation directe avec les clients.
+                                J'ai créé mon auto-entreprise (Studio NVXL) après ma première année, pour mettre en pratique ce que j'apprends, me lancer un défi et gagner en expérience : automatisation de tâches répétitives, scraping de données, mise en place de boutiques et de sites avec WordPress, Shopify et Webflow, et relation directe avec les clients.
                                 Ces missions m'ont appris à travailler en autonomie comme en équipe, à communiquer avec des interlocuteurs non techniques et à m'adapter rapidement à de nouvelles technologies.
                             </p>
 
                             <p className="text-muted-foreground">
                                 Je recherche actuellement une alternance pour septembre 2027, en Île-de-France, dans le développement d'applications ou de sites web.
-                                Si vous avez une opportunité, une idée de projet ou un site que vous souhaitez réaliser, je suis à votre disposition.
+                                Si vous avez une opportunité, une idée de projet ou un processus à automatiser, je suis à votre disposition.
                             </p>
 
                             <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
@@ -50,13 +50,13 @@ export const AboutMe = () => {
                             <div className="gradient-border p-6 ">
                                 <div className="flex items-start gap-4">
                                     <div className="p-3 rounded-full bg-primary/10">
-                                        <Code className="h-6 w-6 text-primary"/>
+                                        <Bot className="h-6 w-6 text-primary"/>
                                     </div>
                                     <div className="text-left">
-                                        <h4 className="font-semibold text-lg"> Développement web </h4>
+                                        <h4 className="font-semibold text-lg"> Automatisation & scraping </h4>
 
                                         <p className="text-muted-foreground">
-                                            Création de sites responsifs et d'applications web avec des frameworks modernes.
+                                            Extraction de données web, bots de notification et automatisation des tâches répétitives pour économiser des heures de travail manuel.
                                         </p>
 
                                     </div>
@@ -86,7 +86,7 @@ export const AboutMe = () => {
                                         <h4 className="font-semibold text-lg"> Services freelance </h4>
 
                                         <p className="text-muted-foreground">
-                                            Conception et réalisation de projets web pour particuliers et entreprises via mon auto-entreprise.
+                                            Intégration no-code (WordPress, Shopify, Webflow) et automatisations sur mesure pour particuliers et entreprises, via mon auto-entreprise.
                                         </p>
 
                                     </div>

@@ -7,6 +7,7 @@ import { Contact } from "../components/Contact.jsx";
 import { Footer} from "../components/Footer.jsx"
 import { Parcours } from "../components/Parcours.jsx";
 import { Entreprise } from "../components/Entreprise.jsx";
+import { Services } from "../components/Services.jsx";
 
 
 export const Home = () => {
@@ -19,6 +20,7 @@ export const Home = () => {
       {/*Main content*/}
       <main>
         <HeroSection/>
+        <Services/>
         <AboutMe/>
         <Parcours/>
         <Entreprise/>
