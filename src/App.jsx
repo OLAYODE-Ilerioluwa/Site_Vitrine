@@ -5,12 +5,14 @@ import { NotFound } from "./pages/NotFound";
 import { Analytics } from '@vercel/analytics/react';
 import { Mention } from "./pages/Mention.jsx";
 import { Confidentialite } from "./pages/Confidentialite.jsx";
+import { ScrollToHash } from "./components/ScrollToHash.jsx";
 
 function App() {
   return (
     <>
     <Toaster />
       <BrowserRouter>
+        <ScrollToHash />
         <Routes>
           <Route  index element={<Home />}/>
           <Route path="/mentions-legales" element={<Mention />} />
